@@ -4,7 +4,11 @@ import string
 import nltk
 from nltk.corpus import stopwords
 from nltk.stem.porter import PorterStemmer
-nltk.download('punkt')
+
+import os
+
+nltk.data.path.append("/tmp")
+nltk.download('punkt', download_dir="/tmp")
 
 ps=PorterStemmer()
 def transform_text(text):
