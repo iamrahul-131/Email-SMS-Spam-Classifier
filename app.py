@@ -8,7 +8,9 @@ from nltk.stem.porter import PorterStemmer
 import os
 
 nltk.data.path.append("/tmp")
-nltk.download('punkt', download_dir="/tmp")
+nltk.download('punkt')
+nltk.download('punkt_tab')
+nltk.download('stopwords')
 
 ps=PorterStemmer()
 def transform_text(text):
